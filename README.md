@@ -95,12 +95,9 @@ Takeaway	25229.5
 
 ## Project Structure:
 Dirty-Cafe-Sales-Analysis/
-│
-├── Dirty_Cafe_Sales_Analysis.ipynb
-│
-├── README.md
-│
-└── dirty_cafe_sales.csv
+│ Dirty_Cafe_Sales_Analysis.ipynb
+│ README.md
+│ dirty_cafe_sales.csv
 The CSV file is optional and should only be included if redistribution is permitted. Otherwise, download it from the original Kaggle source.
 
 ##  Installation and Setup:
