@@ -132,7 +132,5 @@ This project demonstrates the complete data analysis workflow, starting from raw
 It provides practical experience in Python-based data analysis and helps develop skills in data interpretation and communicating findings.
 
 ## Author
-TAMALIKA SAHA
-CSE,Cybersecurity Student
-Kiit,bbsr
+Tamalika Saha
 ---
